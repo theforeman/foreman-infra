@@ -1,3 +1,11 @@
 ---
 profiles::base::monitoring::scrape_targets:
   - '{"__address__" = "localhost:9090", "instance" = "anubis-redmine"}'
+
+logrotate::config:
+  compress: true
+  dateext: true
+  ifempty: false
+  mail: false
+  olddir: false
+  rotate_every: 'day'
